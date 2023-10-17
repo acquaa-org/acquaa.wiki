@@ -23,7 +23,7 @@ We believe in choosing boring(a.k.a battle-tested and stable) technology to buil
 
 ### Deployment
 - Deploy onto AWS
-- Services deployed as docker containers on EC2 using Ansible.
+- Services deployed as docker containers on ECS using Github Actions.
 - Terraform for defining infrastructure.
 - EC2 host configuration done by ansible scripts; pulled and applied by cron.
 
