@@ -3,6 +3,12 @@ Acquaa uses Auth0 as the federated identity management system for authentication
 ## Authentication Flow
 ![Authentication Flow](https://github.com/acquaa-org/acquaa/blob/gh-pages/images/authentication.png)
 
+### Login Flow
+![Login Flow](https://github.com/acquaa-org/acquaa/blob/gh-pages/images/login.png)
+
+### Expiry Flow
+![Expiry Flow](https://github.com/acquaa-org/acquaa/blob/gh-pages/images/expiry.png)
+
 ## Steps for creating an app in Azure AD
 1. Create an app in Azure AD. We will require one for each environment - ie UAT, Prod.
 2. Configure the redirect URI (get it from Acquaa engineering team).
