@@ -1,5 +1,3 @@
-# Data Security Policy
-
 ## Purpose
 
 This policy establishes the requirements for data security for the application hosted on AWS, ensuring the confidentiality, integrity, and availability of sensitive data. This is a _WIP_ document and will be updated as required.
