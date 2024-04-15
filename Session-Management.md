@@ -16,9 +16,12 @@ The time elapsed since the last API access.
 - Idle Timeout:
 The duration after which a user is considered inactive. In our current configuration, it is set to 20 minutes during the 3rd-party test.
 - Max Session Time:
-The maximum duration a user can remain logged in before being forced to log in again (a hard limit). 
+The maximum duration a user can remain logged in before being forced to log in again (a hard limit).
 
-## Details
+## Flow
+![Flow](https://github.com/acquaa-org/acquaa/blob/gh-pages/images/session_mgmt.png)
+
+### Details
 1. Upon login, the client receives a refresh token via a secure, HTTP-only cookie.
 2. The default validity for a refresh token is set to 4 hours (configurable, but we recommended a value that reflects an average user's work session).
 3. The client makes requests to the `/refresh` API (with the refresh token as a cookie) to obtain the access token, which is stored in memory.
