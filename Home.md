@@ -8,3 +8,5 @@ Welcome to the Acquaa wiki!
 [Technology Stack](https://github.com/acquaa-org/acquaa/wiki/Technology-Stack)
 
 [Authentication](https://github.com/acquaa-org/acquaa/wiki/Authentication)
+
+[Session Management](https://github.com/acquaa-org/acquaa/wiki/Session-Management)
