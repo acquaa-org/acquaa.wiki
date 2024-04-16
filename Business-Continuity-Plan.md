@@ -14,6 +14,6 @@ Yet to be defined. Current assumption is RTO in an hour or two, RPO in few minut
 **Active-Active (RPO is none or possibly seconds, RTO in seconds):** Your workload is deployed and actively serves traffic from multiple AWS regions. This strategy requires you to synchronize users and data between the regions you’re using. When recovery time comes, use services such as Amazon Route 53 or AWS Global Accelerator to route user traffic to the entire workload location.
 
 # Acquaa Strategy
-Based on the RTO/RPO requirements of Acquaa, we are going with Pilot Light strategy for disaster recovery. We will be running the replica of databases in us-west-1 region. There can be a few minutes delay in the replication between the regions.
+Based on the RTO/RPO requirements of Acquaa, we are going with Pilot Light strategy for disaster recovery. We will be running the replica of databases in us-west-2 region. There can be a few minutes delay in the replication between the regions.
 
 # Recovery Process
