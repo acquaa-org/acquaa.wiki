@@ -82,5 +82,5 @@ Keeping your data secure also requires that you maintain the security of your ac
 # Revisions
 | Date | Author | Description | Version |
 | ------------- | ------------- | ------------- | ------------- |
-| 16 Apr 2024  | Barbara Wilson  | Incorporate feedback from customer  | 0.2  |
-| 28 Mar 2024  | Barbara Wilson  | First Draft  | 0.1  |
+| Apr 16, 2024  | Barbara Wilson  | Incorporate feedback from customer  | 0.2  |
+| Mar 28, 2024  | Barbara Wilson  | First Draft  | 0.1  |
