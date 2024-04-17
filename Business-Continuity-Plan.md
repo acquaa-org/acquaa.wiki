@@ -45,7 +45,10 @@ Broadly, the following steps will be taken to recover from a disaster in the pri
 - Update service configs if required and spin up the ECS cluster.
 - Switch the traffic to the DR region using Route 53, remap elasic IPs.
 
+### DR Excercises
 Acquaa plans to conduct regular testing of its Disaster Recovery Plan. For example, during such tests, a disaster in a geographic location or region is simulated by taking IT systems, business and operational processes in that location off-line, and allowing such systems and processes to transfer to fail-over locations designated by the Disaster Recovery Plan. During the course of the test, it is verified that business and operations functions can operate at the fail-over location, and hidden or unknown dependencies at the off-line location are identified and logged for later remediation.
+
+**Note:** We will also be available to support customers' DR exercises, provided sufficient notice is given.
 
 # Revisions
 | Date | Author | Description | Version |
