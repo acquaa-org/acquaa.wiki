@@ -34,7 +34,7 @@ The maximum duration a user can remain logged in before being forced to log in a
 10. If the last API access time is greater than the idle timeout, the user will be forced to log out, resulting in an HTTP 401 response.
 11. The idle timeout and max session durations will be configurable to allow flexibility in adapting to different usage scenarios.
 
-# Revisions
+## Revisions
 | Date | Author | Description | Version |
 | ------------- | ------------- | ------------- | ------------- |
 | Aug 09, 2023  | Rajiv Nair  | First Draft  | 0.1  |
