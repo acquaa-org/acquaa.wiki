@@ -46,3 +46,9 @@ Broadly, the following steps will be taken to recover from a disaster in the pri
 - Switch the traffic to the DR region using Route 53, remap elasic IPs.
 
 Acquaa plans to conduct regular testing of its Disaster Recovery Plan. For example, during such tests, a disaster in a geographic location or region is simulated by taking IT systems, business and operational processes in that location off-line, and allowing such systems and processes to transfer to fail-over locations designated by the Disaster Recovery Plan. During the course of the test, it is verified that business and operations functions can operate at the fail-over location, and hidden or unknown dependencies at the off-line location are identified and logged for later remediation.
+
+# Revisions
+| Date | Author | Description | Version |
+| ------------- | ------------- | ------------- | ------------- |
+| Apr 17, 2024  | Rajiv Nair  | Draft for review  | 0.2  |
+| Jul 14, 2023  | Varun Subramanian  | First Draft  | 0.1  |
