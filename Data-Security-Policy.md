@@ -23,10 +23,25 @@ All Access to sensitive data will be controlled and authorized. Any Job function
 - No other employees will have access to this confidential data unless they have a genuine business need.
 
 ## Maintenance, Updates, Upgrades
-AMPCUS owns ACQUAA and is responsible for maintaining the ACQUAA infrastructure and ACQUAA database security. Ampcus will provide notification of modifications, updates and upgrades to DC Water before installation of these changes in production "Update" means any update, bug fix, patch, or correction of the Services or underlying ACQUAA software that Ampcus makes generally available to its customers of the same module, excluding Upgrades. Updates are automatic and available upon Customer’s next login to the Services following an Update at no additional cost to Customer. “Upgrade” means any update of the Services or underlying ACQUAA software such as platform updates, and major product enhancements and/or new features that AMPCUS makes commercially available. AMPCUS shall have no obligation to provide Upgrades to customers and retains the right to offer Upgrades free of cost or on a per customer basis at additional cost. AMPCUS shall have no liability for, or any obligations to, investments in, or modifications to Customer’s hardware, systems or other software which may be necessary to use or access the Services due to a modification, Update, or Upgrade of the Services.
+AMPCUS owns ACQUAA and is responsible for maintaining the ACQUAA infrastructure and ACQUAA database security. Ampcus will provide notification of modifications, updates and upgrades to DC Water before installation of these changes in production.
 
-## Systems and software development
+*"Update"* means any update, bug fix, patch, or correction of the Services or underlying ACQUAA software that Ampcus makes generally available to its customers of the same module, excluding Upgrades. Updates are automatic and available upon Customer’s next login to the Services following an Update at no additional cost to Customer.
+
+*"Upgrade"* means any update of the Services or underlying ACQUAA software such as platform updates, and major product enhancements and/or new features that AMPCUS makes commercially available. AMPCUS shall have no obligation to provide Upgrades to customers and retains the right to offer Upgrades free of cost or on a per customer basis at additional cost.
+
+AMPCUS shall have no liability for, or any obligations to, investments in, or modifications to Customer’s hardware, systems or other software which may be necessary to use or access the Services due to a modification, Update, or Upgrade of the Services.
+
+## Systems and Software Development
 Security is a key component of our design and development process. The teams at ACQUAA follow Agile software development methodologies and have adopted security review processes to work within our chosen frameworks. We mandate peer reviews for design, adherence to coding style guidelines, code reviews, automated compliance and security checks. This reduces incidents of security flaws, and defects in design and implementation. ACQUAA invests heavily in automated as well as manual testing for vulnerabilities and to ensure that the final product excels in all aspects of software quality.
+
+### Source Control
+- Source base access via Git (private repositories).
+- All users are mandated to use multi-factor authentication.
+- Sensitive information is stored in Github Secrets.
+- Code Review via Github.
+- Static code analysis via SonarQube/PMD/Checkstyle etc.
+- Deployment via Github Actions.
+- Services are 'shipped' in Docker containers and deployed onto ECS.
 
 ## Breach Notice
 In the event of a data or security breach, as defined by applicable law, by anyone other than your employee, contractor, or agent, upon discovery of such breach, AMPCUS will initiate remedial actions and notify DC Water of the breach as required by and in compliance with applicable law. AMPCUS’s notification of, or response to, a data breach will not be construed as an acknowledgement by AMPCUS of any fault or liability with respect to the breach. In the event of a security breach, as defined by applicable law, by your Personnel, Authorized, or unauthorized user, contractor, or agent, you shall have responsibility to notify AMPCUS of the breach and inform AMPCUS of any steps you will take to remedy the breach if it impacts ACQUAA as soon as possible.
@@ -35,11 +50,10 @@ In the event of a data or security breach, as defined by applicable law, by anyo
 Despite best efforts, no method of transmission over the Internet and no method of electronic storage is perfectly secure. AMPCUS’ ACQUAA breach notification procedures are consistent with our obligations under applicable country, state and/or federal laws and regulations, as well as any industry rules and contractual commitments. 
 
 
-# SECURITY SAFEGUARDS STATEMENT
+# Security Safeguards Statement
 This Security Safeguards statement applies to ACQUAA services offered by AMPCUS. We take our responsibility to implement security safeguards and controls seriously with regards to your data. We implement physical, technical, and administrative safeguards to prevent unauthorized access, maintain accuracy, integrity, security, and facilitate correct use of personal information. The following is a brief overview of controls we have in place to protect your data. Further detailed information on topics is available via the ACQUAA wiki website.
 
 ## Physical Security
-Our information systems and technical infrastructure reside on AWS. Physical controls are designated via contract with AWS.
 ACQUAA data centers are on AWS which are geographically distributed and employ a variety of physical security measures. Information about the data center setup is available online. For e.g., at [AWS Data Centers](https://aws.amazon.com/compliance/data-center/data-centers/).
 
 ### Further References
@@ -74,19 +88,38 @@ Ampcus conducts background screening at the time of hire (to the extent permitte
 Ampcus has a dedicated Information Security Team responsible for security, compliance, education, and incident response for the ACQUAA product.
 
 ## Continuous Monitoring 
-ACQUAA has continuous monitoring across the information system. In addition, ACQUAA has a 24x7x365 on-call rotation with alerting on deviations from our baselines. This includes but not limited to real-time alerts based on availability, performance, IDS/IPS, Next-Generation Endpoint Protection, and SIEM findings. ACQUAA also has near-real time alerting based on external security posture of our products. 
+ACQUAA has continuous monitoring across the information system. In addition, ACQUAA has a 24x7x365 on-call rotation with alerting on deviations from our baselines. This includes but not limited to real-time alerts based on availability, performance, IDS/IPS, Next-Generation Endpoint Protection, and SIEM findings. ACQUAA also has near-real time alerting based on external security posture of our products.
 
 ## Security Scanning 
 ACQUAA staff perform weekly internal and external automated scans against the infrastructure and SaaS applications. Annually AMPCUS performs ACQUAA penetration tests that includes full network, application, and code vulnerability assessment. 
 
 ## Vulnerability Management 
-AMPCUS maintains ACQUAA dashboard to track vulnerabilities, patching activities, and to ensure remediation is performed within specified timeframes. Severity and remediation timeframes follow recommended CISA and NIST 800-53 guidelines. 
+AMPCUS maintains ACQUAA dashboard to track vulnerabilities, patching activities, and to ensure remediation is performed within specified timeframes. Severity and remediation timeframes follow recommended CISA and NIST 800-53 guidelines.
 
-## Encryption and Data Security 
-ACQUAA encrypts all data in transit and at rest using AES 256 compliant encryption.
+## Infrastructure Security
+ACQUAA security policies cover several threat prevention and infrastructure management procedures for malware prevention, monitoring, vulnerability management, network security, operating system security and incident management. Infrastructure management is automated via terraform (IaC).
 
-## Infrastructure security
-ACQUAA security policies cover several threat prevention and infrastructure management procedures for malware prevention, monitoring, vulnerability management, network security, operating system security and incident management.
+### Access Control
+- Access is restricted to authorized personnel only.
+- Access is logged and can be reviewed as needed.
+- Access is controlled via IAM policies and MFA is mandated.
+- Multiple accounts to separate environments to limit impact of a breach.
+- Access to production systems is restricted to a limited number of personnel.
+
+### Encryption and Data Security
+- `Client to API` calls are done over SSL/TLS1.2.
+- Database backups and snapshots are encrypted at REST using AES-256 encryption.
+
+### Application
+  - Federated Authentication is implemented (Auth0).
+  - Authorizations built on JWT.
+
+### Log collection
+  - Detailed log are collected (Cloudwatch).
+
+### Resource Management 
+- Keys managed using AWS Key Management Infrastructure.
+- Certificate Management via AWS Certificate Manager.
 
 ## Information Security Incident Management 
 AMPCUS maintains ACQUAA security incident response policies and procedures covering the initial response, investigation, customer notification (no less than required by applicable law or contract), public communication, and remediation. These policies are reviewed annually.
