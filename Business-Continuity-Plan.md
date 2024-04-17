@@ -1,12 +1,15 @@
-# Objective
-Acquaa production is hosted in AWS us-east-2 region. In case of a failure (if one of the AWS services used by Acquaa in us-east-2 goes down), we need a way to minimize the downtime and switch the workload to another region.
+To minimize service interruption due to hardware failure, natural disaster or other catastrophes, Acquaa has implemented a disaster recovery program at its data centres. This program includes multiple components to minimize the risk of any single point of failure, including the following: 
+- **Data replication and backup:** Acquaa application data is replicated to systems within a data centre and to the Disaster Recovery (DR) site which is in another region to mitigate issues in a location. 
+- **Location Diversity**: Acquaa operates across geographically distributed set of data centres that are designed to maintain service continuity in the event of a disaster or other incident in a single region. High-speed connections between the data centres help support swift failover. Management of the data centres is also distributed across the United States and India to provide location-independent, round-the-clock coverage and system administration . 
+
+In addition to the redundancy of data, and regionally disparate data centres, Acquaa also has a business continuity plan for its headquarters in Chantilly, VA. This plan accounts for major disasters, such as a seismic event or a public health crisis, and it assumes services may be unavailable for up to 30 days. This plan is designed to enable continued operations of our services for our customers.
 
 # Recovery Time Objective & Recovery Point Objective
 ## RTO
 | Component  | Outage | Notes |
 | ------------- | ------------- | ------------- |
 | Application/Services (Active-Active) | Minimal outage | We mandate that a certain number of servers must be active. If the count of active servers drops below a threshold, we automatically spin up new servers. |
-| Databases  |  1-2 hours | The standby replica database is automatically promoted to become the new primary database. This process may take some time, depending on the size of the database and the replication lag. In case of data center failure, this will take longer.  |
+| Databases  |  1-2 hours | The standby replica database is automatically promoted to become the new primary database. This process may take some time, depending on the size of the database and the replication lag. In case of data centre failure, this will take longer.  |
 | Data Centre  | 4-6 hours | This is the time taken to switch to the DR data centre and spin up services and the database from the last replica snapshot. |
 
 **Note:** The time stated here is from the point in time when recovery actions are initiated in the primary server until service is resumed in the alternate server.
@@ -29,6 +32,17 @@ In such worst case scenarios, it may be necessary to restore data from backup fi
 **Active-Active (RPO is none or possibly seconds, RTO in seconds):** Your workload is deployed and actively serves traffic from multiple AWS regions. This strategy requires you to synchronize users and data between the regions you’re using. When recovery time comes, use services such as Amazon Route 53 or AWS Global Accelerator to route user traffic to the entire workload location.
 
 # Acquaa Strategy
-Based on the RTO/RPO requirements of Acquaa, we are going with Pilot Light strategy for disaster recovery. We will be running the replica of databases in us-west-2 region. There can be a few minutes delay in the replication between the regions.
+Based on the RTO/RPO requirements of Acquaa, we are going with Pilot Light strategy for disaster recovery. We will be running the replica of the primary database in a different availability zone in the us-east-2 region and another in the us-west-2 (DR) region. There can be a few minutes delay in the replication between the regions.
 
 # Recovery Process
+Our environments (QA/UAT/PROD) are templated using Terraform, so we can quickly spin up the infrastructure in any AWS region.
+The DR region is us-west-2(Oregon) while the primary region is us-east-2(Ohio).
+Broadly, the following steps will be taken to recover from a disaster in the primary region:
+
+### Steps
+- Spin up a new RDS instance in the DR region with a snapshot from the prod replica (also in the DR region).
+- Set up replication in another availability zone in the DR region.
+- Update service configs if required and spin up the ECS cluster.
+- Switch the traffic to the DR region using Route 53, remap elasic IPs.
+
+Acquaa plans to conduct regular testing of its Disaster Recovery Plan. For example, during such tests, a disaster in a geographic location or region is simulated by taking IT systems, business and operational processes in that location off-line, and allowing such systems and processes to transfer to fail-over locations designated by the Disaster Recovery Plan. During the course of the test, it is verified that business and operations functions can operate at the fail-over location, and hidden or unknown dependencies at the off-line location are identified and logged for later remediation.
