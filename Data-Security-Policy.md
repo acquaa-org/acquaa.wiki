@@ -78,3 +78,9 @@ All ACQUAA data is backed up and replicated remotely according to the backup and
 
 ## Customer Responsibilities 
 Keeping your data secure also requires that you maintain the security of your accounts by using sufficiently complex passwords. You should also ensure that you have sufficient security on your own systems and data, and be vigilant of targeted credential attacks (i.e. phishing).
+
+# Revisions
+| Date | Author | Description | Version |
+| ------------- | ------------- | ------------- | ------------- |
+| 16 Apr 2024  | Barbara Wilson  | Incorporate feedback from customer  | 0.2  |
+| 28 Mar 2024  | Barbara Wilson  | First Draft  | 0.1  |
