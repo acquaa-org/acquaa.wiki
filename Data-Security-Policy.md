@@ -43,7 +43,7 @@ Our information systems and technical infrastructure reside on AWS. Physical con
 ACQUAA data centers are on AWS which are geographically distributed and employ a variety of physical security measures. Information about the data center setup is available online. For e.g., at [AWS Data Centers](https://aws.amazon.com/compliance/data-center/data-centers/).
 
 ### Further References
-- [Physical Security Checklist](https://github.com/acquaa-org/acquaa/blob/gh-pages/docs/AWS_Physical_Security.pdf)
+- [PDF:Physical Security Checklist](https://github.com/acquaa-org/acquaa/blob/gh-pages/docs/AWS_Physical_Security.pdf)
 - [Data Center Controls](https://aws.amazon.com/compliance/data-center/controls/)
 - [Security](https://aws.amazon.com/security/)
 - [Compliance](https://aws.amazon.com/compliance/)
