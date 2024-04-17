@@ -58,23 +58,23 @@ Ampcus conducts background screening at the time of hire (to the extent permitte
 ### Security Personnel
 Ampcus has a dedicated Information Security Team responsible for security, compliance, education, and incident response for the ACQUAA product.
 
-### Continuous Monitoring 
+## Continuous Monitoring 
 ACQUAA has continuous monitoring across the information system. In addition, ACQUAA has a 24x7x365 on-call rotation with alerting on deviations from our baselines. This includes but not limited to real-time alerts based on availability, performance, IDS/IPS, Next-Generation Endpoint Protection, and SIEM findings. ACQUAA also has near-real time alerting based on external security posture of our products. 
 
-### Security Scanning 
+## Security Scanning 
 ACQUAA staff perform weekly internal and external automated scans against the infrastructure and SaaS applications. Annually AMPCUS performs ACQUAA penetration tests that includes full network, application, and code vulnerability assessment. 
 
-### Vulnerability Management 
+## Vulnerability Management 
 AMPCUS maintains ACQUAA dashboard to track vulnerabilities, patching activities, and to ensure remediation is performed within specified timeframes. Severity and remediation timeframes follow recommended CISA and NIST 800-53 guidelines. 
 
-### Encryption and Data Security 
+## Encryption and Data Security 
 ACQUAA encrypts all data in transit and at rest using AES 256 compliant encryption. Customer data is stored in the Data zone segmented by utility client organizations. 
 
-### Information Security Incident Management 
+## Information Security Incident Management 
 AMPCUS maintains ACQUAA security incident response policies and procedures covering the initial response, investigation, customer notification (no less than required by applicable law or contract), public communication, and remediation. These policies are reviewed annually.
 
-### Business Continuity and Disaster Recovery 
+## Business Continuity and Disaster Recovery 
 All ACQUAA data is backed up and replicated remotely according to the backup and retention policy. Backups are encrypted and tested continuously to ensure integrity. ACQUAA resides on AWS with both primary and secondary datacenters designated in the event of a disaster. 
 
-### Customer Responsibilities 
+## Customer Responsibilities 
 Keeping your data secure also requires that you maintain the security of your accounts by using sufficiently complex passwords. You should also ensure that you have sufficient security on your own systems and data, and be vigilant of targeted credential attacks (i.e. phishing).
