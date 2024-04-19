@@ -22,6 +22,9 @@ All Access to sensitive data will be controlled and authorized. Any Job function
 - Access to sensitive customer information such as email, address and business data is restricted to employees that have a legitimate need to view such information.
 - No other employees will have access to this confidential data unless they have a genuine business need.
 
+## Tenant Isolation
+Acquaa is a multi-tenant application where logical separation between tenants is enforced. This is achieved by tagging data with an `organization id`. This is enforced across the application. In terms of access control, tenants can only access their own data where the `organization id` is determined from their credentials.
+
 ## Maintenance, Updates, Upgrades
 AMPCUS owns ACQUAA and is responsible for maintaining the ACQUAA infrastructure and ACQUAA database security. Ampcus will provide notification of modifications, updates and upgrades to DC Water before installation of these changes in production.
 
