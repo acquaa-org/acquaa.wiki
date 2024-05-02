@@ -1,4 +1,5 @@
 Acquaa uses Auth0 as the federated identity management system for authentication as well authorisation to an extent.
+Please see [Auth0 Data Privacy and Compliance](https://auth0.com/docs/secure/data-privacy-and-compliance) for more information about Auth0.
 
 ## Authentication Flow
 ![Authentication Flow](https://github.com/acquaa-org/acquaa/blob/gh-pages/images/authentication.png)
