@@ -25,7 +25,8 @@ Note down the following information as they are needed for configuring Auth0 (to
 The above information is needed in Auth0 for configuring authentication via Azure AD.
 
 ## References
-1. https://auth0.com/docs/authenticate/identity-providers/enterprise-identity-providers/azure-active-directory/v2#register-your-app-with-azure-ad
-2. https://learn.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app
-3. https://learn.microsoft.com/en-us/azure/active-directory/develop/quickstart-configure-app-access-web-apis#add-permissions-to-access-web-apis
-4. https://auth0.com/blog/what-is-and-how-does-single-sign-on-work/
+1. https://auth0.com/docs/authenticate/identity-providers/enterprise-identity-providers/oidc
+2. https://auth0.com/docs/authenticate/identity-providers/enterprise-identity-providers/azure-active-directory/v2#register-your-app-with-azure-ad
+3. https://learn.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app
+4. https://learn.microsoft.com/en-us/azure/active-directory/develop/quickstart-configure-app-access-web-apis#add-permissions-to-access-web-apis
+5. https://auth0.com/blog/what-is-and-how-does-single-sign-on-work/
