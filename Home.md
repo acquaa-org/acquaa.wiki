@@ -9,6 +9,7 @@ Welcome to the Acquaa wiki!
 **Notifications**
 - [Email Notifications](https://github.com/acquaa-org/acquaa/wiki/Notifications)
 - [Understanding the Bounce List](https://github.com/acquaa-org/acquaa/wiki/Understanding-the-Bounce-List)
+- [Bounce Classifications](https://github.com/acquaa-org/acquaa/wiki/Bounce-Classifications)
 
 **Security**
 - [Authentication](https://github.com/acquaa-org/acquaa/wiki/Authentication)
