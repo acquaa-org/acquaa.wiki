@@ -1,3 +1,6 @@
+> [!WARNING]
+> This information is outdated and needs to be updated. Please contact the Acquaa team for more information.
+
 The _Companies_ module caters to companies that need to administer their users and assets in a centralised fashion.
 
 This includes 
