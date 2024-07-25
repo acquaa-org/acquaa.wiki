@@ -1,12 +1,19 @@
 Welcome to the Acquaa wiki!
 
 
-[Architecture](https://github.com/acquaa-org/acquaa/wiki/Architecture)
+**Technology**
+- [Architecture](https://github.com/acquaa-org/acquaa/wiki/Architecture)
+- [Integrations](https://github.com/acquaa-org/acquaa/wiki/Integrations)
+- [Technology Stack](https://github.com/acquaa-org/acquaa/wiki/Technology-Stack)
 
-[Integrations](https://github.com/acquaa-org/acquaa/wiki/Integrations)
+**Notifications**
+- [Email Notifications](https://github.com/acquaa-org/acquaa/wiki/Notifications)
+- [Understanding the Bounce List](https://github.com/acquaa-org/acquaa/wiki/Understanding-the-Bounce-List)
 
-[Technology Stack](https://github.com/acquaa-org/acquaa/wiki/Technology-Stack)
+**Security**
+- [Authentication](https://github.com/acquaa-org/acquaa/wiki/Authentication)
+- [Session Management](https://github.com/acquaa-org/acquaa/wiki/Session-Management)
 
-[Authentication](https://github.com/acquaa-org/acquaa/wiki/Authentication)
-
-[Session Management](https://github.com/acquaa-org/acquaa/wiki/Session-Management)
+**Policies**
+- [Business Continuity Plan](https://github.com/acquaa-org/acquaa/wiki/Business-Continuity-Plan)
+- [Data Security Policy](https://github.com/acquaa-org/acquaa/wiki/Data-Security-Policy)
