@@ -21,3 +21,8 @@ This is when the person receiving the email marks it as unwanted or "spam."
 This happens when the recipient chooses to stop receiving all emails from the sender by clicking on a special link in the email.
 
 These events help email senders understand what's happening with the emails they're trying to send and how recipients are responding to them.
+
+***
+
+### References
+[Tracking Events](https://www.twilio.com/docs/sendgrid/for-developers/tracking-events/event)
