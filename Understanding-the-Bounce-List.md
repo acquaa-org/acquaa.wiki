@@ -6,6 +6,9 @@ Receiving server could not or would not accept mail to this recipient permanentl
 ### Blocked
 Receiving server could not or would not accept the message temporarily. If a recipient has previously unsubscribed from your emails, the message is dropped. This is similar to a bounce, but it's temporary. The recipient's email system isn't accepting the email right now, but it might accept it later.
 
+> [!NOTE]
+> Please see [Bounce Classifications](https://github.com/acquaa-org/acquaa/wiki/Bounce-Classifications) for more details on the bounce and block types.
+
 ### Dropped
 This happens when the email system decides not to send the email for various reasons. It could be because the email looks like spam, the recipient has asked not to receive emails anymore, or there's a problem with how the email is set up.
 
