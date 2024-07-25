@@ -38,3 +38,22 @@ Continue to the How to address content rejections section for more information
 ### Spam or malicious content.
 
 This type of content rejection occurs when the message you sent closely resembles known spam or malicious email. Mailbox providers and spam filtering companies are constantly reviewing which messages generate negative feedback from their users. This is a moving target. What recipients were marking as spam last year might be totally different than what they are marking as spam today.
+
+## Reputation
+The Reputation classification is used to group rejections that indicate the mailbox provider detects reputation issues with your sending domain or sending IP. Mailbox providers establish your sender reputation using complex algorithms that use hundreds or even thousands of signals to determine your trustworthiness as a sender. In most cases, it's difficult to determine the exact reason a mailbox provider has decided you have a poor reputation. However, your reputation is largely determined by two things: how your recipients engage with your messages and sending behaviour.
+
+## Frequency/Volume Too High
+The Frequency/Volume Too High classification groups rejections that indicate the mailbox provider is unable or unwilling to process the number of messages you are trying to send. You are either sending too many messages or sending them too quickly. Every mailbox provider has different capabilities for receiving email. Some, like Gmail, can receive mail about as fast as anyone can send it. However, many smaller mailbox providers lack the bandwidth to accept massive amounts of email very quickly. In these cases, a mailbox provider can temporarily reject email to protect their systems. Mailbox providers can also permanently reject messages if the sender is greatly exceeding the provider's limits.
+
+Some rejections related to sending frequency or sending volume can also fall under the Reputation classification. Sending volume and frequency limits are often tied to reputation.
+
+## Mailbox Unavailable
+The Mailbox Unavailable classification is used to group rejection messages that indicate the recipient mail server is unable to deliver the email due to a problem with an individual recipient's mailbox. These rejections do not indicate that the address you tried to reach was invalid. It simply means that the specific mailbox is currently unavailable or not accepting messages. A mailbox can be unavailable for a number of reasons.
+
+- A mailbox can be full. This means the mailbox is out of space and unable to accept additional email for the recipient. This often (but not always) indicates an inactive email address or a secondary (junk mail) account.
+- A mailbox can be deactivated. This typically occurs when the owner of the mailbox has not accessed the email account for an extended period of time. Mailbox providers will eventually purge these accounts from their system and they will become Invalid Addresses.
+- A recipient can temporarily deactivate their mailbox, preventing any new mail from being delivered.
+- A mailbox can be temporarily suspended by the mailbox provider. Some mailbox providers will return these rejections for lapses in payment or if a large amount of spam or unwanted email is being sent from the mailbox.
+
+## Unclassified
+Some rejection messages are indecipherable or ambiguous. Most mailbox providers return helpful, well-written rejection messages that give you some idea of what the problem is. Some mailbox providers do not. Rejection messages like "550 There was a problem" are common. When we receive rejection messages that are this ambiguous, we place them into the Unclassified bucket.
