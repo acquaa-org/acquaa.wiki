@@ -57,3 +57,8 @@ The Mailbox Unavailable classification is used to group rejection messages that 
 
 ## Unclassified
 Some rejection messages are indecipherable or ambiguous. Most mailbox providers return helpful, well-written rejection messages that give you some idea of what the problem is. Some mailbox providers do not. Rejection messages like "550 There was a problem" are common. When we receive rejection messages that are this ambiguous, we place them into the Unclassified bucket.
+
+***
+
+### References:
+[Bounce and Block Classification](https://www.twilio.com/docs/sendgrid/ui/analytics-and-reporting/bounce-and-block-classifications)
